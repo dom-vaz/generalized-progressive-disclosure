@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://progressive-disclosure.dev/schemas/1.0.0/demand.schema.json",
+  "title": "Demand",
+  "oneOf": [
+    {
+      "type": "object", "required": ["kind", "units"], "additionalProperties": false,
+      "properties": { "kind": { "const": "disclose" }, "units": { "type": "array", "items": { "type": "string" } } }
+    },
+    {
+      "type": "object", "required": ["kind", "units"], "additionalProperties": false,
+      "properties": { "kind": { "const": "withdraw" }, "units": { "type": "array", "items": { "type": "string" } } }
+    },
+    {
+      "type": "object", "required": ["kind", "target", "query", "count"], "additionalProperties": false,
+      "properties": {
+        "kind": { "const": "search" },
+        "target": { "type": "string" },
+        "query": { "description": "Opaque to the core." },
+        "count": { "type": "integer", "minimum": 0 },
+        "disclose": { "type": "boolean", "default": false }
+      }
+    },
+    {
+      "type": "object", "required": ["kind"], "additionalProperties": false,
+      "properties": { "kind": { "const": "close" } }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[project]
+name = "progressive-disclosure"
+version = "1.0.0rc1"
+description = "Reference implementation of the Generalized Progressive Disclosure manifest."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/dom-vaz/generalized-progressive-disclosure"
+Repository = "https://github.com/dom-vaz/generalized-progressive-disclosure"
+Documentation = "https://github.com/dom-vaz/generalized-progressive-disclosure/tree/main/docs"
+Issues = "https://github.com/dom-vaz/generalized-progressive-disclosure/issues"
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/progressive_disclosure"]

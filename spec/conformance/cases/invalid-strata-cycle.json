@@ -1,0 +1,55 @@
+{
+  "id": "invalid-strata-cycle",
+  "title": "The strata must form a partial order",
+  "covers": [
+    "M4.3",
+    "M3.1"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "S0",
+        "S1"
+      ],
+      "finer_than": [
+        [
+          "S1",
+          "S0"
+        ],
+        [
+          "S0",
+          "S1"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "r",
+        "stratum": "S0",
+        "scent": "scent of r",
+        "cost": {
+          "tokens": {
+            "estimate": 10,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      }
+    ],
+    "edges": []
+  },
+  "limits": {
+    "tokens": 100
+  },
+  "open": {
+    "refused": "invalid-material"
+  },
+  "steps": []
+}

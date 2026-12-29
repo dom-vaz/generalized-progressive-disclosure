@@ -1,0 +1,116 @@
+{
+  "id": "invalid-missing-cost",
+  "title": "Each unit has a cost in each declared budget",
+  "covers": [
+    "M4.3",
+    "M3.3"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "S0",
+        "S1",
+        "S2"
+      ],
+      "finer_than": [
+        [
+          "S1",
+          "S0"
+        ],
+        [
+          "S2",
+          "S1"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "r",
+        "stratum": "S0",
+        "scent": "scent of r",
+        "cost": {
+          "tokens": {
+            "estimate": 10,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "a",
+        "stratum": "S1",
+        "scent": "scent of a",
+        "cost": {},
+        "covers": "complete"
+      },
+      {
+        "id": "b",
+        "stratum": "S1",
+        "scent": "scent of b",
+        "cost": {
+          "tokens": {
+            "estimate": 30,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "a1",
+        "stratum": "S2",
+        "scent": "scent of a1",
+        "cost": {
+          "tokens": {
+            "estimate": 40,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "b1",
+        "stratum": "S2",
+        "scent": "scent of b1",
+        "cost": {
+          "tokens": {
+            "estimate": 50,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      }
+    ],
+    "edges": [
+      [
+        "a",
+        "r"
+      ],
+      [
+        "b",
+        "r"
+      ],
+      [
+        "a1",
+        "a"
+      ],
+      [
+        "b1",
+        "b"
+      ]
+    ]
+  },
+  "limits": {
+    "tokens": 100
+  },
+  "open": {
+    "refused": "invalid-material"
+  },
+  "steps": []
+}

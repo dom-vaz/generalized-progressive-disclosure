@@ -1,0 +1,984 @@
+{
+  "id": "retrieval-episode",
+  "title": "The worked episode of examples/applied/retrieval-episode.md",
+  "covers": [
+    "M4.20",
+    "M4.22",
+    "M4.23",
+    "M4.13",
+    "M4.17",
+    "M4.24",
+    "M3.16"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "corpus",
+        "title",
+        "section",
+        "text"
+      ],
+      "finer_than": [
+        [
+          "title",
+          "corpus"
+        ],
+        [
+          "section",
+          "title"
+        ],
+        [
+          "text",
+          "section"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "policies",
+        "stratum": "corpus",
+        "scent": "412 policy documents. Search to see candidates.",
+        "cost": {
+          "tokens": {
+            "estimate": 0,
+            "tolerance": 0
+          }
+        },
+        "covers": "unbounded"
+      }
+    ],
+    "edges": []
+  },
+  "limits": {
+    "tokens": 400
+  },
+  "plugins": {
+    "selector": true,
+    "search": [
+      {
+        "hits": [
+          {
+            "id": "d1",
+            "stratum": "title",
+            "scent": "Refund policy",
+            "cost": {
+              "tokens": {
+                "estimate": 10,
+                "tolerance": 0
+              }
+            },
+            "covers": "pending"
+          },
+          {
+            "id": "d2",
+            "stratum": "title",
+            "scent": "Shipping policy",
+            "cost": {
+              "tokens": {
+                "estimate": 10,
+                "tolerance": 0
+              }
+            },
+            "covers": "pending"
+          },
+          {
+            "id": "d3",
+            "stratum": "title",
+            "scent": "Digital goods terms",
+            "cost": {
+              "tokens": {
+                "estimate": 10,
+                "tolerance": 0
+              }
+            },
+            "covers": "pending"
+          },
+          {
+            "id": "d4",
+            "stratum": "title",
+            "scent": "Privacy policy",
+            "cost": {
+              "tokens": {
+                "estimate": 10,
+                "tolerance": 0
+              }
+            },
+            "covers": "pending"
+          }
+        ],
+        "edges": [
+          [
+            "d1",
+            "policies"
+          ],
+          [
+            "d2",
+            "policies"
+          ],
+          [
+            "d3",
+            "policies"
+          ],
+          [
+            "d4",
+            "policies"
+          ]
+        ]
+      },
+      {
+        "hits": [
+          {
+            "id": "d7",
+            "stratum": "title",
+            "scent": "Subscription terms",
+            "cost": {
+              "tokens": {
+                "estimate": 10,
+                "tolerance": 0
+              }
+            },
+            "covers": "pending"
+          },
+          {
+            "id": "d1",
+            "stratum": "title",
+            "scent": "Refund policy",
+            "cost": {
+              "tokens": {
+                "estimate": 10,
+                "tolerance": 0
+              }
+            },
+            "covers": "pending"
+          }
+        ],
+        "edges": [
+          [
+            "d7",
+            "policies"
+          ],
+          [
+            "d1",
+            "policies"
+          ]
+        ]
+      }
+    ],
+    "extend": {
+      "d1": [
+        {
+          "units": [
+            {
+              "id": "d1.a",
+              "stratum": "section",
+              "scent": "Physical goods",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d1.b",
+              "stratum": "section",
+              "scent": "Digital goods",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d1.c",
+              "stratum": "section",
+              "scent": "Exceptions",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            }
+          ],
+          "edges": [
+            [
+              "d1.a",
+              "d1"
+            ],
+            [
+              "d1.b",
+              "d1"
+            ],
+            [
+              "d1.c",
+              "d1"
+            ]
+          ]
+        }
+      ],
+      "d3": [
+        {
+          "units": [
+            {
+              "id": "d3.a",
+              "stratum": "section",
+              "scent": "Licenses",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d3.b",
+              "stratum": "section",
+              "scent": "Refunds",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            }
+          ],
+          "edges": [
+            [
+              "d3.a",
+              "d3"
+            ],
+            [
+              "d3.b",
+              "d3"
+            ]
+          ]
+        }
+      ],
+      "d1.b": [
+        {
+          "units": [
+            {
+              "id": "d1.b.txt",
+              "stratum": "text",
+              "scent": "full text of d1.b",
+              "cost": {
+                "tokens": {
+                  "estimate": 150,
+                  "tolerance": 0
+                }
+              },
+              "covers": "complete"
+            }
+          ],
+          "edges": [
+            [
+              "d1.b.txt",
+              "d1.b"
+            ]
+          ]
+        }
+      ],
+      "d3.b": [
+        {
+          "units": [
+            {
+              "id": "d3.b.txt",
+              "stratum": "text",
+              "scent": "full text of d3.b",
+              "cost": {
+                "tokens": {
+                  "estimate": 120,
+                  "tolerance": 0
+                }
+              },
+              "covers": "complete"
+            }
+          ],
+          "edges": [
+            [
+              "d3.b.txt",
+              "d3.b"
+            ]
+          ]
+        }
+      ],
+      "d1.c": [
+        {
+          "units": [
+            {
+              "id": "d1.c.txt",
+              "stratum": "text",
+              "scent": "full text of d1.c",
+              "cost": {
+                "tokens": {
+                  "estimate": 90,
+                  "tolerance": 0
+                }
+              },
+              "covers": "complete"
+            }
+          ],
+          "edges": [
+            [
+              "d1.c.txt",
+              "d1.c"
+            ]
+          ]
+        }
+      ],
+      "d7": [
+        {
+          "units": [
+            {
+              "id": "d7.a",
+              "stratum": "section",
+              "scent": "Cancellation",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d7.b",
+              "stratum": "section",
+              "scent": "Refunds",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            }
+          ],
+          "edges": [
+            [
+              "d7.a",
+              "d7"
+            ],
+            [
+              "d7.b",
+              "d7"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "open": {
+    "events": [
+      {
+        "event": "episode_opened",
+        "roots": [
+          "policies"
+        ],
+        "spent": {
+          "tokens": 0
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "apply": {
+        "kind": "search",
+        "target": "policies",
+        "query": "refund policy digital goods",
+        "count": 4
+      },
+      "events": [
+        {
+          "event": "material_extended",
+          "units": [
+            {
+              "id": "d1",
+              "stratum": "title",
+              "scent": "Refund policy",
+              "cost": {
+                "tokens": {
+                  "estimate": 10,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d2",
+              "stratum": "title",
+              "scent": "Shipping policy",
+              "cost": {
+                "tokens": {
+                  "estimate": 10,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d3",
+              "stratum": "title",
+              "scent": "Digital goods terms",
+              "cost": {
+                "tokens": {
+                  "estimate": 10,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d4",
+              "stratum": "title",
+              "scent": "Privacy policy",
+              "cost": {
+                "tokens": {
+                  "estimate": 10,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            }
+          ],
+          "edges": [
+            [
+              "d1",
+              "policies"
+            ],
+            [
+              "d2",
+              "policies"
+            ],
+            [
+              "d3",
+              "policies"
+            ],
+            [
+              "d4",
+              "policies"
+            ]
+          ]
+        },
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "search",
+            "target": "policies",
+            "query": "refund policy digital goods",
+            "count": 4
+          }
+        }
+      ],
+      "note": "demand 1"
+    },
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "d1",
+          "d3"
+        ]
+      },
+      "events": [
+        {
+          "event": "material_extended",
+          "units": [
+            {
+              "id": "d1.a",
+              "stratum": "section",
+              "scent": "Physical goods",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d1.b",
+              "stratum": "section",
+              "scent": "Digital goods",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d1.c",
+              "stratum": "section",
+              "scent": "Exceptions",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            }
+          ],
+          "edges": [
+            [
+              "d1.a",
+              "d1"
+            ],
+            [
+              "d1.b",
+              "d1"
+            ],
+            [
+              "d1.c",
+              "d1"
+            ]
+          ]
+        },
+        {
+          "event": "material_extended",
+          "units": [
+            {
+              "id": "d3.a",
+              "stratum": "section",
+              "scent": "Licenses",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d3.b",
+              "stratum": "section",
+              "scent": "Refunds",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            }
+          ],
+          "edges": [
+            [
+              "d3.a",
+              "d3"
+            ],
+            [
+              "d3.b",
+              "d3"
+            ]
+          ]
+        },
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "d1",
+              "d3"
+            ]
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "d1",
+          "spent": {
+            "tokens": 10
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "d3",
+          "spent": {
+            "tokens": 20
+          }
+        }
+      ],
+      "note": "demand 2"
+    },
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "d1.b",
+          "d3.b"
+        ]
+      },
+      "events": [
+        {
+          "event": "material_extended",
+          "units": [
+            {
+              "id": "d1.b.txt",
+              "stratum": "text",
+              "scent": "full text of d1.b",
+              "cost": {
+                "tokens": {
+                  "estimate": 150,
+                  "tolerance": 0
+                }
+              },
+              "covers": "complete"
+            }
+          ],
+          "edges": [
+            [
+              "d1.b.txt",
+              "d1.b"
+            ]
+          ]
+        },
+        {
+          "event": "material_extended",
+          "units": [
+            {
+              "id": "d3.b.txt",
+              "stratum": "text",
+              "scent": "full text of d3.b",
+              "cost": {
+                "tokens": {
+                  "estimate": 120,
+                  "tolerance": 0
+                }
+              },
+              "covers": "complete"
+            }
+          ],
+          "edges": [
+            [
+              "d3.b.txt",
+              "d3.b"
+            ]
+          ]
+        },
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "d1.b",
+              "d3.b"
+            ]
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "d1.b",
+          "spent": {
+            "tokens": 50
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "d3.b",
+          "spent": {
+            "tokens": 80
+          }
+        }
+      ],
+      "note": "demand 3"
+    },
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "d1.b.txt"
+        ]
+      },
+      "events": [
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "d1.b.txt"
+            ]
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "d1.b.txt",
+          "spent": {
+            "tokens": 230
+          }
+        }
+      ],
+      "note": "demand 4"
+    },
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "d3.b.txt"
+        ]
+      },
+      "events": [
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "d3.b.txt"
+            ]
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "d3.b.txt",
+          "spent": {
+            "tokens": 350
+          }
+        }
+      ],
+      "note": "demand 5"
+    },
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "d1.c",
+          "d1.a"
+        ]
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "d1.c",
+              "d1.a"
+            ]
+          },
+          "reason": "wall"
+        }
+      ],
+      "note": "demand 6: 350 + 60 = 410 > 400"
+    },
+    {
+      "apply": {
+        "kind": "withdraw",
+        "units": [
+          "d3.b.txt"
+        ]
+      },
+      "events": [
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "withdraw",
+            "units": [
+              "d3.b.txt"
+            ]
+          }
+        },
+        {
+          "event": "unit_withdrawn",
+          "unit": "d3.b.txt",
+          "spent": {
+            "tokens": 230
+          }
+        }
+      ],
+      "note": "demand 7"
+    },
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "d1.c"
+        ]
+      },
+      "events": [
+        {
+          "event": "material_extended",
+          "units": [
+            {
+              "id": "d1.c.txt",
+              "stratum": "text",
+              "scent": "full text of d1.c",
+              "cost": {
+                "tokens": {
+                  "estimate": 90,
+                  "tolerance": 0
+                }
+              },
+              "covers": "complete"
+            }
+          ],
+          "edges": [
+            [
+              "d1.c.txt",
+              "d1.c"
+            ]
+          ]
+        },
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "d1.c"
+            ]
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "d1.c",
+          "spent": {
+            "tokens": 260
+          }
+        }
+      ],
+      "note": "demand 8"
+    },
+    {
+      "apply": {
+        "kind": "search",
+        "target": "policies",
+        "query": "subscription refund",
+        "count": 2,
+        "disclose": true
+      },
+      "events": [
+        {
+          "event": "material_extended",
+          "units": [
+            {
+              "id": "d7",
+              "stratum": "title",
+              "scent": "Subscription terms",
+              "cost": {
+                "tokens": {
+                  "estimate": 10,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            }
+          ],
+          "edges": [
+            [
+              "d7",
+              "policies"
+            ]
+          ]
+        },
+        {
+          "event": "material_extended",
+          "units": [
+            {
+              "id": "d7.a",
+              "stratum": "section",
+              "scent": "Cancellation",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            },
+            {
+              "id": "d7.b",
+              "stratum": "section",
+              "scent": "Refunds",
+              "cost": {
+                "tokens": {
+                  "estimate": 30,
+                  "tolerance": 0
+                }
+              },
+              "covers": "pending"
+            }
+          ],
+          "edges": [
+            [
+              "d7.a",
+              "d7"
+            ],
+            [
+              "d7.b",
+              "d7"
+            ]
+          ]
+        },
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "search",
+            "target": "policies",
+            "query": "subscription refund",
+            "count": 2,
+            "disclose": true
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "d7",
+          "spent": {
+            "tokens": 270
+          }
+        }
+      ],
+      "note": "demand 9"
+    },
+    {
+      "apply": {
+        "kind": "close"
+      },
+      "events": [
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "close"
+          }
+        },
+        {
+          "event": "episode_stopped",
+          "status": "satisfied"
+        }
+      ],
+      "note": "demand 10"
+    },
+    {
+      "state": {
+        "disclosed": [
+          "policies",
+          "d1",
+          "d3",
+          "d1.b",
+          "d3.b",
+          "d1.b.txt",
+          "d1.c",
+          "d7"
+        ],
+        "withdrawn": [
+          "d3.b.txt"
+        ],
+        "status": "satisfied"
+      }
+    }
+  ]
+}

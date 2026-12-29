@@ -1,0 +1,79 @@
+{
+  "id": "open-extension-invalid",
+  "title": "An extension that adds a root is invalid",
+  "covers": [
+    "M4.5",
+    "M3.14"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "S0",
+        "S1",
+        "S2"
+      ],
+      "finer_than": [
+        [
+          "S1",
+          "S0"
+        ],
+        [
+          "S2",
+          "S1"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "r",
+        "stratum": "S0",
+        "scent": "scent of r",
+        "cost": {
+          "tokens": {
+            "estimate": 10,
+            "tolerance": 0
+          }
+        },
+        "covers": "pending"
+      }
+    ],
+    "edges": []
+  },
+  "limits": {
+    "tokens": 200
+  },
+  "plugins": {
+    "extend": {
+      "r": [
+        {
+          "units": [
+            {
+              "id": "x",
+              "stratum": "S1",
+              "scent": "scent of x",
+              "cost": {
+                "tokens": {
+                  "estimate": 5,
+                  "tolerance": 0
+                }
+              },
+              "covers": "complete"
+            }
+          ],
+          "edges": []
+        }
+      ]
+    }
+  },
+  "open": {
+    "refused": "extension-invalid"
+  },
+  "steps": []
+}

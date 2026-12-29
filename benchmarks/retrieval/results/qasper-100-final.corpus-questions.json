@@ -1,0 +1,802 @@
+{
+  "0a01341ddca3fe4c8727be7cf5841091c6ca3d0b": {
+    "paper_id": "1901.10133",
+    "raw_question": "Do they release code?",
+    "corpus_question": "Is code released for the method that structures an unordered text document into sections?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "c824714b35bc5cf1"
+  },
+  "11e8bd4abf5f8bdabad3e8f0691e6d0ad6c326af": {
+    "paper_id": "1909.08970",
+    "raw_question": "What is the baseline?",
+    "corpus_question": "What is the baseline model for the Realistic Urban Navigation (RUN) task?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "5ac211fe8516e3da"
+  },
+  "12159f04e0427fe33fa05af6ba8c950f1a5ce5ea": {
+    "paper_id": "1705.01265",
+    "raw_question": "Which hyperparameters were varied in the experiments on the four tasks?",
+    "corpus_question": "Which hyperparameters were varied in the experiments on the four tasks evaluating feature set augmentation with word embedding clusters?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "dab84322579dc221"
+  },
+  "133eb4aa4394758be5f41744c60c99901b2bc01c": {
+    "paper_id": "2001.03131",
+    "raw_question": "Do they perform error analysis?",
+    "corpus_question": "Do the authors of the comparative analysis on offensive language detection perform error analysis?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "236fed11a281e594"
+  },
+  "1591068b747c94f45b948e12edafe74b5e721047": {
+    "paper_id": "1802.07862",
+    "raw_question": "How large is their MNER SnapCaptions dataset?",
+    "corpus_question": "How large is the MNER SnapCaptions dataset for multimodal named entity recognition?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "0f94b2e4b0ac0920"
+  },
+  "193ee49ae0f8827a6e67388a10da59e137e7769f": {
+    "paper_id": "2004.01853",
+    "raw_question": "What is masked document generation?",
+    "corpus_question": "What is masked document generation in the context of STEP (Sequence-to-Sequence Transformer Pre-training) for document summarization?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "b8182256eb51178d"
+  },
+  "1cb100182508cf55b3509283c0e2bbcd527d625e": {
+    "paper_id": "1601.02403",
+    "raw_question": "How is the data in the new corpus come sourced?",
+    "corpus_question": "How is the data in the new corpus for argumentation mining in user-generated Web discourse sourced?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "000e51add2b2e2fc"
+  },
+  "1ed49a8c07ef0ac15cfa6b7decbde6604decbd5b": {
+    "paper_id": "1906.07701",
+    "raw_question": "What dataset does this approach achieve state of the art results on?",
+    "corpus_question": "What dataset does the translate-and-refine approach for multimodal machine translation achieve state-of-the-art results on?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "ae768aba1e43c6c7"
+  },
+  "1ff0fccf0dca95a6630380c84b0422bed854269a": {
+    "paper_id": "1911.06964",
+    "raw_question": "How are models evaluated in this human-machine communication game?",
+    "corpus_question": "How are models evaluated in the human-machine communication game for textual autocomplete?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "e959d488e975141f"
+  },
+  "206739417251064b910ae9e5ff096e867ee10fb8": {
+    "paper_id": "1601.02403",
+    "raw_question": "What argumentation phenomena encounter in actual data are now accounted for by this work?",
+    "corpus_question": "What argumentation phenomena encountered in actual Web data are accounted for in argumentation mining of user-generated Web discourse?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "cfb9606a4da9d90c"
+  },
+  "223dc2b9ea34addc0f502003c2e1c1141f6b36a7": {
+    "paper_id": "1910.12795",
+    "raw_question": "What off-the-shelf reward learning algorithm from RL for joint data manipulation learning and model training is adapted?",
+    "corpus_question": "In gradient-based learning of data manipulation schemes for augmentation and weighting, what off-the-shelf reward learning algorithm from RL is adapted for joint data manipulation learning and model training?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "0dc81767fc6ad37e"
+  },
+  "2268c9044e868ba0a16e92d2063ada87f68b5d03": {
+    "paper_id": "1909.06162",
+    "raw_question": "Did ensemble schemes help in boosting peformance, by how much?",
+    "corpus_question": "Did ensemble schemes help boost performance in the MIC-CIS system for fine-grained propaganda detection, and by how much?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "49d32fecdffd59a8"
+  },
+  "249c805ee6f2ebe4dbc972126b3d82fb09fa3556": {
+    "paper_id": "1908.04042",
+    "raw_question": "how is diversity measured?",
+    "corpus_question": "How is diversity measured when evaluating tag recommendations for e-book annotation?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "183e20725a7bc9e6"
+  },
+  "27275fe9f6a9004639f9ac33c3a5767fea388a98": {
+    "paper_id": "2003.11645",
+    "raw_question": "What hyperparameters are explored?",
+    "corpus_question": "What hyperparameters are explored in the study on Word2Vec optimal hyper-parameters and their impact on NLP downstream tasks?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "6262d4083105db96"
+  },
+  "2740e3d7d33173664c1c5ab292c7ec75ff6e0802": {
+    "paper_id": "2002.01207",
+    "raw_question": "what datasets were used?",
+    "corpus_question": "What datasets were used to evaluate the feature-rich biLSTM model for Arabic diacritic recovery?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "b1de98e4958c25ee"
+  },
+  "29923a824c98b3ba85ced964a0e6a2af35758abe": {
+    "paper_id": "2002.01320",
+    "raw_question": "How is the quality of the data empirically evaluated?",
+    "corpus_question": "How is the quality of the CoVoST speech-to-text translation corpus empirically evaluated?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "6f23bbc9d81cae06"
+  },
+  "29c014baf99fb9f40b5171aab3e2c7f12a748f79": {
+    "paper_id": "1908.04042",
+    "raw_question": "what algorithms did they use?",
+    "corpus_question": "What algorithms were used for e-book tag recommendations?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "a06dc2967785175d"
+  },
+  "2ad4d3d222f5237ed97923640bc8e199409cbe52": {
+    "paper_id": "1911.06964",
+    "raw_question": "What user variations have been tested?",
+    "corpus_question": "What user variations have been tested in the human-machine communication game for textual autocomplete?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "2e3fde69c0963676"
+  },
+  "2c6b50877133a499502feb79a682f4023ddab63e": {
+    "paper_id": "1810.04428",
+    "raw_question": "what language does this paper focus on?",
+    "corpus_question": "What language does the neural text simplification study using simplified corpora focus on?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "b77d0767d4e81266"
+  },
+  "2c947447d81252397839d58c75ebcc71b34379b5": {
+    "paper_id": "2001.08868",
+    "raw_question": "On what Text-Based Games are experiments performed?",
+    "corpus_question": "On what text-based games are experiments performed for the exploration and imitation-learning-based agent?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "b4a995cee614f0f9"
+  },
+  "2cd37743bcc7ea3bd405ce6d91e79e5339d7642e": {
+    "paper_id": "1601.02403",
+    "raw_question": "Do they report results only on English data?",
+    "corpus_question": "Do the authors of the study on argumentation mining in user-generated Web discourse report results only on English data?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "70a96d1c90e644a5"
+  },
+  "2ea4347f1992b0b3958c4844681ff0fe4d0dd1dd": {
+    "paper_id": "1904.09535",
+    "raw_question": "What neural network modules are included in NeuronBlocks?",
+    "corpus_question": "What neural network modules are included in NeuronBlocks?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "d40d0f85a1495e04"
+  },
+  "326588b1de9ba0fd049ab37c907e6e5413e14acd": {
+    "paper_id": "1810.04428",
+    "raw_question": "what state of the art methods did they compare with?",
+    "corpus_question": "What state-of-the-art methods did the neural text simplification study using simplified corpora compare with?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "f2b39077e43b3a75"
+  },
+  "3415762847ed13acc3c90de60e3ef42612bc49af": {
+    "paper_id": "1910.12795",
+    "raw_question": "How much is classification performance improved in experiments for low data regime and class-imbalance problems?",
+    "corpus_question": "When learning data manipulation schemes for augmentation and weighting, how much is classification performance improved in experiments for low data regime and class-imbalance problems?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "27d89cbdd078c949"
+  },
+  "348886b4762db063711ef8b7a10952375fbdcb57": {
+    "paper_id": "1906.07701",
+    "raw_question": "Do they report results only on English dataset?",
+    "corpus_question": "Does the translate-and-refine approach for multimodal machine translation report results only on an English dataset?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "0e70c024e0e5d534"
+  },
+  "37861be6aecd9242c4fdccdfcd06e48f3f1f8f81": {
+    "paper_id": "1811.00383",
+    "raw_question": "On how many language pairs do they show that preordering assisting language sentences helps translation quality?",
+    "corpus_question": "On how many language pairs do the authors show that preordering assisting language sentences helps translation quality in extremely low-resource multilingual NMT?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "b747cd4a122a8fea"
+  },
+  "384bf1f55c34b36cb03f916f50bbefade6c86a75": {
+    "paper_id": "1909.00326",
+    "raw_question": "Does their model suffer exhibit performance drops when incorporating word importance?",
+    "corpus_question": "Do neural machine translation models exhibit performance drops when incorporating word importance?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "7042b4899b6ed3eb"
+  },
+  "3fff37b9f68697d080dbd9d9008a63907137644e": {
+    "paper_id": "2001.03131",
+    "raw_question": "How do their results compare to state-of-the-art?",
+    "corpus_question": "How do the results of the comparative analysis on offensive language detection compare to state-of-the-art?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "55752d7b473431ac"
+  },
+  "42084c41343e5a6ae58a22e5bfc5ce987b5173de": {
+    "paper_id": "1705.05437",
+    "raw_question": "Does the paper explore extraction from electronic health records?",
+    "corpus_question": "Does the primer on biomedical information extraction for NLP researchers explore extraction from electronic health records?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "a611a995c9092461"
+  },
+  "43f56301c5d2f50b6449b582652f2351cbe90e70": {
+    "paper_id": "1901.10133",
+    "raw_question": "What kind of model do they use?",
+    "corpus_question": "What kind of model is used for structuring an unordered text document into sections based on keywords?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "1b60c16216646c16"
+  },
+  "455d4ef8611f62b1361be4f6387b222858bb5e56": {
+    "paper_id": "1603.09631",
+    "raw_question": "How was this data collected?",
+    "corpus_question": "How was the dialog dataset for interactive fact learning collected?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "4d3ef5738c2f0044"
+  },
+  "4625cfba3083346a96e573af5464bc26c34ec943": {
+    "paper_id": "1810.04428",
+    "raw_question": "by how much did their model improve?",
+    "corpus_question": "By how much did the neural text simplification model trained with simplified corpora improve?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "fd8e2f09455b9b91"
+  },
+  "48bd71477d5f89333fa7ce5c4556e4d950fb16ed": {
+    "paper_id": "2002.01207",
+    "raw_question": "what surface-level features are used?",
+    "corpus_question": "What surface-level features are used in the feature-rich biLSTM model for Arabic diacritic recovery?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "139d662b8b8a5d9e"
+  },
+  "4dc268e3d482e504ca80d2ab514e68fd9b1c3af1": {
+    "paper_id": "1908.04042",
+    "raw_question": "how many tags do they look at?",
+    "corpus_question": "How many tags are considered when evaluating tag recommendations for e-book annotation?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "f2537359fb2d3a2f"
+  },
+  "4f253dfced6a749bf57a1b4984dc962ce9550184": {
+    "paper_id": "1904.09535",
+    "raw_question": "How do the authors evidence the claim that many engineers find it a big overhead to choose from multiple frameworks, models and optimization techniques?",
+    "corpus_question": "How do the authors of NeuronBlocks evidence the claim that many engineers find it a big overhead to choose from multiple frameworks, models, and optimization techniques?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "91b7846afb998ccb"
+  },
+  "5152b78f5dfee26f1b13f221c1405ffa9b9ba3a4": {
+    "paper_id": "1802.08636",
+    "raw_question": "What is their ROUGE score?",
+    "corpus_question": "What is the ROUGE score of the reinforcement learning sentence-ranking approach for extractive summarization?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "dc0ea026aab1d72f"
+  },
+  "55507f066073b29c1736b684c09c045064053ba9": {
+    "paper_id": "2004.02192",
+    "raw_question": "What are the distinctive characteristics of how Arabic speakers use offensive language?",
+    "corpus_question": "What are the distinctive characteristics of how Arabic speakers use offensive language?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "69821f42d24518c8"
+  },
+  "559920ebe19e99e43418c2f0455a0ffdc8edaaa2": {
+    "paper_id": "1901.10133",
+    "raw_question": "What is an unordered text document, do these arise in real-world corpora?",
+    "corpus_question": "What is an unordered text document, do these arise in real-world corpora?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "591e496aac61a3e1"
+  },
+  "559c68802ee2bb8b11e2188127418ca3a6155ba7": {
+    "paper_id": "2002.01320",
+    "raw_question": "Is the data in CoVoST annotated for dialect?",
+    "corpus_question": "Is the data in CoVoST annotated for dialect?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "7fa40e526df4a1c5"
+  },
+  "568fb7989a133564d84911e7cb58e4d8748243ef": {
+    "paper_id": "2001.08868",
+    "raw_question": "How is trajectory with how rewards extracted?",
+    "corpus_question": "In exploration and imitation-learning-based agents for text-based computer games, how is a trajectory with how rewards extracted?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "7c24ee51ef391a6c"
+  },
+  "56b7319be68197727baa7d498fa38af0a8440fe4": {
+    "paper_id": "1909.06162",
+    "raw_question": "What extracted features were most influencial on performance?",
+    "corpus_question": "What extracted features were most influential on performance in the MIC-CIS system for fine-grained propaganda detection?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "2d1844f51fdd15bb"
+  },
+  "59e58c6fc63cf5b54b632462465bfbd85b1bf3dd": {
+    "paper_id": "2004.02192",
+    "raw_question": "In what way is the offensive dataset not biased by topic, dialect or target?",
+    "corpus_question": "In what way is the Arabic offensive Twitter dataset not biased by topic, dialect, or target?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "012ae6112eae1006"
+  },
+  "5eabfc6cc8aa8a99e6e42514ef9584569cb75dec": {
+    "paper_id": "1808.09111",
+    "raw_question": "Do they evaluate only on English datasets?",
+    "corpus_question": "Is unsupervised syntactic structure learning with invertible neural projections evaluated only on English datasets?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "1970a9ee39c4dbf2"
+  },
+  "63bb2040fa107c5296351c2b5f0312336dad2863": {
+    "paper_id": "1705.01265",
+    "raw_question": "How were the cluster extracted?",
+    "corpus_question": "How were the word embedding clusters extracted for feature set augmentation?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "a426f15aab7b6eff"
+  },
+  "6424e442b34a576f904d9649d63acf1e4fdefdfc": {
+    "paper_id": "1808.09111",
+    "raw_question": "What datasets do they evaluate on?",
+    "corpus_question": "What datasets are used to evaluate unsupervised syntactic structure learning with invertible neural projections?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "832831d7f388f689"
+  },
+  "68cd8433a75eee7d100dbbfedebbf53873a21720": {
+    "paper_id": "1901.10133",
+    "raw_question": "Do they release a data set?",
+    "corpus_question": "Is a dataset released for the task of structuring an unordered text document into sections?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "2e9aac1e4470ec4b"
+  },
+  "6a219d7c58451842aa5d6819a7cdf51c55e9fc0f": {
+    "paper_id": "2002.01320",
+    "raw_question": "What domains are covered in the corpus?",
+    "corpus_question": "What domains are covered in the CoVoST speech-to-text translation corpus?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "18eb90f1d4230469"
+  },
+  "6b7354d7d715bad83183296ce2f3ddf2357cb449": {
+    "paper_id": "1909.06162",
+    "raw_question": "Which basic neural architecture perform best by itself?",
+    "corpus_question": "Which basic neural architecture performs best by itself in the MIC-CIS system for fine-grained propaganda detection?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "00bb96538596d971"
+  },
+  "6c91d44d5334a4ac80100eead4e105d34e99a284": {
+    "paper_id": "1909.00326",
+    "raw_question": "Which model architectures do they test their word importance approach on?",
+    "corpus_question": "Which neural machine translation model architectures are tested with the gradient-based word importance approach?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "0b47c9ea57cf0a11"
+  },
+  "7595260c5747aede0b32b7414e13899869209506": {
+    "paper_id": "2003.11645",
+    "raw_question": "What sentiment analysis dataset is used?",
+    "corpus_question": "What sentiment analysis dataset is used in the study on Word2Vec optimal hyper-parameters?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "df274a47b18facdf"
+  },
+  "7697baf8d8d582c1f664a614f6332121061f87db": {
+    "paper_id": "1601.02403",
+    "raw_question": "Which machine learning methods are used in experiments?",
+    "corpus_question": "Which machine learning methods are used in experiments for argumentation mining in user-generated Web discourse?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "587cc7e23119fdbf"
+  },
+  "76ed74788e3eb3321e646c48ae8bf6cdfe46dca1": {
+    "paper_id": "2002.01207",
+    "raw_question": "what linguistics features are used?",
+    "corpus_question": "What linguistic features are used in the feature-rich biLSTM model for Arabic diacritic recovery?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "40661d7d7ac8ce22"
+  },
+  "79413ff5d98957c31866f22179283902650b5bb6": {
+    "paper_id": "1908.04042",
+    "raw_question": "what dataset was used?",
+    "corpus_question": "What dataset was used to evaluate tag recommendations for e-book annotation?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "348b2037762fde50"
+  },
+  "7cd22ca9e107d2b13a7cc94252aaa9007976b338": {
+    "paper_id": "1802.07862",
+    "raw_question": "Do they inspect their model to see if their model learned to associate image parts with words related to entities?",
+    "corpus_question": "In multimodal named entity recognition for short social media posts, is the model inspected to see if it learned to associate image parts with words related to entities?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "39ba7a2f8004430d"
+  },
+  "7e62a53823aba08bc26b2812db016f5ce6159565": {
+    "paper_id": "1811.00383",
+    "raw_question": "Which dataset(s) do they experiment with?",
+    "corpus_question": "Which dataset(s) do the authors experiment with when addressing word-order divergence in multilingual NMT for extremely low-resource languages?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "58a0dadfb182f914"
+  },
+  "8756b7b9ff5e87e4efdf6c2f73a0512f05b5ae3f": {
+    "paper_id": "1708.06185",
+    "raw_question": "what pretrained word embeddings were used?",
+    "corpus_question": "What pretrained word embeddings were used in the Seernet tweet emotion intensity estimator for EmoInt-2017?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "6fd8eb4d73f87502"
+  },
+  "887c6727e9f25ade61b4853a869fe712fe0b703d": {
+    "paper_id": "1808.09111",
+    "raw_question": "What is the invertibility condition?",
+    "corpus_question": "What is the invertibility condition in unsupervised syntactic structure learning with invertible neural projections?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "c986f7aef7dfbeca"
+  },
+  "8dc707a0daf7bff61a97d9d854283e65c0c85064": {
+    "paper_id": "2002.01320",
+    "raw_question": "Is Arabic one of the 11 languages in CoVost?",
+    "corpus_question": "Is Arabic one of the 11 languages in CoVost?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "d8cd582c5712416b"
+  },
+  "8dda1ef371933811e2a25a286529c31623cca0c6": {
+    "paper_id": "2004.02192",
+    "raw_question": "How many annotators tagged each tweet?",
+    "corpus_question": "How many annotators tagged each tweet in the Arabic offensive language Twitter dataset?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "04ee4dea5408f4b5"
+  },
+  "92d1a6df3041667dc662376938bc65527a5a1c3c": {
+    "paper_id": "1705.01265",
+    "raw_question": "Do they report results only on English datasets?",
+    "corpus_question": "Are results reported only on English datasets in the study on feature set augmentation using word embedding clusters?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "1a7442dbf49ff7f2"
+  },
+  "93beae291b455e5d3ecea6ac73b83632a3ae7ec7": {
+    "paper_id": "1909.00326",
+    "raw_question": "How do their models decide how much improtance to give to the output words?",
+    "corpus_question": "How do neural machine translation models decide how much importance to give to output words in gradient-based word importance attribution?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "64e0163651b65c8a"
+  },
+  "a0543b4afda15ea47c1e623c7f00d4aaca045be0": {
+    "paper_id": "1802.07862",
+    "raw_question": "Can named entities in SnapCaptions be discontigious?",
+    "corpus_question": "Can named entities in SnapCaptions be discontigious?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "b6596c630d115af1"
+  },
+  "a1ac2a152710335519c9a907eec60d9f468b19db": {
+    "paper_id": "1909.06162",
+    "raw_question": "What is specific to multi-granularity and multi-tasking neural arhiteture design?",
+    "corpus_question": "What is specific to the multi-granularity and multi-tasking neural architecture design of the MIC-CIS system for fine-grained propaganda detection?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "ef7887fc564cef2e"
+  },
+  "a313e98994fc039a82aa2447c411dda92c65a470": {
+    "paper_id": "1811.00383",
+    "raw_question": "How do they match words before reordering them?",
+    "corpus_question": "How do the authors match words before reordering them when addressing word-order divergence in multilingual NMT for extremely low-resource languages?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "1520067a3f99b53e"
+  },
+  "a4a1fcef760b133e9aa876ac28145ad98a609927": {
+    "paper_id": "1705.01265",
+    "raw_question": "Which other hyperparameters, other than number of clusters are typically evaluated in this type of research?",
+    "corpus_question": "Which hyperparameters other than the number of clusters are typically evaluated in feature set augmentation using word embedding clusters?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "0de1f3aaf24b247a"
+  },
+  "a6d3e57de796172c236e33a6ceb4cca793dc2315": {
+    "paper_id": "1802.08636",
+    "raw_question": "What are the baselines?",
+    "corpus_question": "What are the baselines for the reinforcement learning sentence-ranking approach to extractive summarization?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "86a29b28e5568286"
+  },
+  "a778b8204a415b295f73b93623d09599f242f202": {
+    "paper_id": "2001.03131",
+    "raw_question": "What is the Random Kitchen Sink approach?",
+    "corpus_question": "What is the Random Kitchen Sink approach?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "64e108707d0a9d4a"
+  },
+  "a8c862d8c5da3f060eedf3395a3d0a97fd8a12d8": {
+    "paper_id": "1901.10133",
+    "raw_question": "Which languages do they evaluate on?",
+    "corpus_question": "Which languages are evaluated on for structuring an unordered text document using keywords?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "4c1a39e9896030ba"
+  },
+  "ab54cd2dc83141bad3cb3628b3f0feee9169a556": {
+    "paper_id": "1908.04042",
+    "raw_question": "which algorithm was the highest performer?",
+    "corpus_question": "Which algorithm was the highest performer for e-book tag recommendations?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "cebadc4e963d6e97"
+  },
+  "adbf33c6144b2f5c40d0c6a328a92687a476f371": {
+    "paper_id": "1802.07862",
+    "raw_question": "Does their NER model learn NER from both text and images?",
+    "corpus_question": "Does the multimodal named entity recognition model for short social media posts learn NER from both text and images?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "f03329804853fb85"
+  },
+  "aef607d2ac46024be17b1ddd0ed3f13378c563a6": {
+    "paper_id": "1909.00326",
+    "raw_question": "How do they measure which words are under-translated by NMT models?",
+    "corpus_question": "How is word under-translation measured in neural machine translation models using gradient-based word importance?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "7876d7db40d33299"
+  },
+  "b1cf5739467ba90059add58d11b73d075a11ec86": {
+    "paper_id": "1904.09535",
+    "raw_question": "Do they report results only on English?",
+    "corpus_question": "Do the authors of NeuronBlocks report results only on English?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "1065b35256784570"
+  },
+  "b3de9357c569fb1454be8f2ac5fcecaea295b967": {
+    "paper_id": "2004.02192",
+    "raw_question": "How many tweets are in the dataset?",
+    "corpus_question": "How many tweets are in the Arabic offensive language Twitter dataset?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "ded2e9521856ddad"
+  },
+  "b4f881331b975e6e4cab1868267211ed729d782d": {
+    "paper_id": "1908.04042",
+    "raw_question": "how large is the vocabulary?",
+    "corpus_question": "How large is the vocabulary in the hybrid tag recommendation system for e-book annotation?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "6a0ab5bea80888a2"
+  },
+  "bc16ce6e9c61ae13d46970ebe6c4728a47f8f425": {
+    "paper_id": "1603.09631",
+    "raw_question": "What is the average length of dialog?",
+    "corpus_question": "What is the average length of a dialog in the dataset collected for interactive learning of new facts through dialog?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "445963be0573935b"
+  },
+  "bc84c5a58c57038910f7720d7a784560054d3e1a": {
+    "paper_id": "2002.01320",
+    "raw_question": "Which languages are part of the corpus?",
+    "corpus_question": "Which languages are part of the CoVoST speech-to-text translation corpus?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "b8b0dd6ba07497f6"
+  },
+  "bd419f4094186a5ce74ba6ac1622b24e29e553f4": {
+    "paper_id": "1909.08970",
+    "raw_question": "How well did the baseline perform?",
+    "corpus_question": "How well did the baseline model perform on the Realistic Urban Navigation (RUN) task?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "5f5a776df04352b2"
+  },
+  "c01784b995f6594fdb23d7b62f20a35ae73eaa77": {
+    "paper_id": "2001.08868",
+    "raw_question": "How do the authors show that their learned policy generalize better than existing solutions to unseen games?",
+    "corpus_question": "How is the learned policy for exploration-based language learning in text-based games shown to generalize better than existing solutions to unseen games?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "0c1400d5ea360eb5"
+  },
+  "c08aab979dcdc8f4fe8ec1337c3c8290ab13414e": {
+    "paper_id": "1708.06185",
+    "raw_question": "how many total combined features were there?",
+    "corpus_question": "How many total combined features were used in the Seernet tweet emotion intensity estimator for EmoInt-2017?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "3688b6240b82dec3"
+  },
+  "c2d1387e08cf25cb6b1f482178cca58030e85b70": {
+    "paper_id": "2003.11645",
+    "raw_question": "Do they test both skipgram and c-bow?",
+    "corpus_question": "Do the authors of the study on Word2Vec optimal hyper-parameters test both skip-gram and CBOW?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "96a4fbfd6dd49eaa"
+  },
+  "c9305e5794b65b33399c22ac8e4e024f6b757a30": {
+    "paper_id": "1909.06162",
+    "raw_question": "What is best performing model among author's submissions, what performance it had?",
+    "corpus_question": "What is the best performing model among the MIC-CIS submissions for fine-grained propaganda detection, and what performance did it achieve?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "ad4379a66c23c75c"
+  },
+  "cee8cfaf26e49d98e7d34fa1b414f8f31d6502ad": {
+    "paper_id": "2002.01320",
+    "raw_question": "What is the architecture of their model?",
+    "corpus_question": "What is the architecture of the speech-to-text translation model evaluated on CoVoST?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "f0b5735643b12cf1"
+  },
+  "cf874cd9023d901e10aa8664b813d32501e7e4d2": {
+    "paper_id": "1705.05437",
+    "raw_question": "What is NER?",
+    "corpus_question": "What is NER?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "f92dfd7b2addec74"
+  },
+  "d087539e6a38c42f0a521ff2173ef42c0733878e": {
+    "paper_id": "1909.11687",
+    "raw_question": "Why are prior knowledge distillation techniques models are ineffective in producing student models with vocabularies different from the original teacher models?",
+    "corpus_question": "Why are prior knowledge distillation techniques models are ineffective in producing student models with vocabularies different from the original teacher models?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "0699593450adce53"
+  },
+  "d6401cece55a14d2a35ba797a0878dfe2deabedc": {
+    "paper_id": "1601.02403",
+    "raw_question": "What challenges do different registers and domains pose to this task?",
+    "corpus_question": "What challenges do different registers and domains pose to argumentation mining in user-generated Web discourse?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "ff426636b6d31a35"
+  },
+  "db72a78a7102b5f0e75a4d9e1a06a3c2e7aabb21": {
+    "paper_id": "2002.01207",
+    "raw_question": "what are the previous state of the art?",
+    "corpus_question": "What are the previous state-of-the-art methods for Arabic diacritic recovery?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "d0746b71a9881e9c"
+  },
+  "df0257ab04686ddf1c6c4d9b0529a7632330b98e": {
+    "paper_id": "2001.08868",
+    "raw_question": "How better does new approach behave than existing solutions?",
+    "corpus_question": "How much better does the exploration and imitation-learning-based agent perform on text-based games compared to existing solutions?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "c90913b08a189e20"
+  },
+  "e48e750743aef36529fbea4328b8253dbe928b4d": {
+    "paper_id": "1708.06185",
+    "raw_question": "what dataset was used?",
+    "corpus_question": "What dataset was used by Seernet at EmoInt-2017 for estimating tweet emotion intensity?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "fbf1080e23f7267c"
+  },
+  "e838275bb0673fba0d67ac00e4307944a2c17be3": {
+    "paper_id": "2004.02192",
+    "raw_question": "How did they analyze which topics, dialects and gender are most associated with tweets?",
+    "corpus_question": "How did the authors of the Arabic offensive language Twitter study analyze which topics, dialects, and gender are most associated with offensive tweets?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "ff1a631151a485db"
+  },
+  "e949b28f6d1f20e18e82742e04d68158415dc61e": {
+    "paper_id": "1909.06162",
+    "raw_question": "What participating systems had better results than ones authors submitted?",
+    "corpus_question": "What participating systems had better results than the MIC-CIS submissions in the 2019 fine-grained propaganda detection shared task?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "fa9aee092f2e8dd6"
+  },
+  "eac9dae3492e17bc49c842fb566f464ff18c049b": {
+    "paper_id": "1601.02403",
+    "raw_question": "What argument components do the ML methods aim to identify?",
+    "corpus_question": "What argument components do the machine learning methods aim to identify in user-generated Web discourse?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "39d25bb5c8fb1a93"
+  },
+  "ebf0d9f9260ed61cbfd79b962df3899d05f9ebfb": {
+    "paper_id": "1810.04428",
+    "raw_question": "what are the sizes of both datasets?",
+    "corpus_question": "What are the sizes of both datasets used in the neural text simplification study with simplified corpora?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "a096252c755079c8"
+  },
+  "ed2eb4e54b641b7670ab5a7060c7b16c628699ab": {
+    "paper_id": "2004.01853",
+    "raw_question": "Which of the three pretraining tasks is the most helpful?",
+    "corpus_question": "Which of the three pretraining tasks in STEP for document summarization is the most helpful?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "8dc40be3969d6396"
+  },
+  "ef3567ce7301b28e34377e7b62c4ec9b496f00bf": {
+    "paper_id": "2003.11645",
+    "raw_question": "What Named Entity Recognition dataset is used?",
+    "corpus_question": "What Named Entity Recognition dataset is used in the study evaluating Word2Vec optimal hyper-parameters?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "a23907dc386dd862"
+  },
+  "efe9bad55107a6be7704ed97ecce948a8ca7b1d2": {
+    "paper_id": "1909.11687",
+    "raw_question": "What state-of-the-art compression techniques were used in the comparison?",
+    "corpus_question": "What state-of-the-art compression techniques were used in the comparison for extreme language model compression with optimal subwords and shared projections?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "3a53e09314fc7ebe"
+  },
+  "f03112b868b658c954db62fc64430bebbaa7d9e0": {
+    "paper_id": "1802.08636",
+    "raw_question": "Do they use other evaluation metrics besides ROUGE?",
+    "corpus_question": "Do the authors of the reinforcement learning sentence-ranking approach for extractive summarization use other evaluation metrics besides ROUGE?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "c4bdb30386163694"
+  },
+  "f651cd144b7749e82aa1374779700812f64c8799": {
+    "paper_id": "1810.04428",
+    "raw_question": "what evaluation metrics did they use?",
+    "corpus_question": "What evaluation metrics were used in the neural text simplification study with simplified corpora?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "fdce46d99e55a040"
+  },
+  "f7a89b9cd2792f23f2cb43d50a01b8218a6fbb24": {
+    "paper_id": "1802.07862",
+    "raw_question": "Which types of named entities do they recognize?",
+    "corpus_question": "Which types of named entities are recognized in multimodal named entity recognition for short social media posts?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "86c2c91c367c5dce"
+  },
+  "f8f4e4a50d2b3fbd193327e79ea32d8d057e1414": {
+    "paper_id": "2002.01320",
+    "raw_question": "How was the dataset collected?",
+    "corpus_question": "How was the CoVoST speech-to-text translation dataset collected?",
+    "rewritten": true,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "df1d6d0e89391c6f"
+  },
+  "ffde866b1203a01580eb33237a0bb9da71c75ecf": {
+    "paper_id": "2002.01320",
+    "raw_question": "How big is Augmented LibriSpeech dataset?",
+    "corpus_question": "How big is Augmented LibriSpeech dataset?",
+    "rewritten": false,
+    "model_id": "gemini-4-hydrogen",
+    "input_hash": "37a918d319ae3909"
+  }
+}

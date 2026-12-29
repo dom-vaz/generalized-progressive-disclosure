@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://progressive-disclosure.dev/schemas/1.0.0/material.schema.json",
+  "title": "Material",
+  "description": "A Material: strata, units, refines edges, and budget declarations. Normative for shape; the manifest prose is correct where they disagree.",
+  "type": "object",
+  "required": ["strata", "units", "edges", "budgets"],
+  "additionalProperties": false,
+  "properties": {
+    "strata": {
+      "type": "object",
+      "required": ["ids", "finer_than"],
+      "additionalProperties": false,
+      "properties": {
+        "ids": { "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true },
+        "finer_than": {
+          "description": "Pairs [finer, coarser]. The transitive closure must be a partial order.",
+          "type": "array",
+          "items": { "type": "array", "prefixItems": [{ "type": "string" }, { "type": "string" }], "minItems": 2, "maxItems": 2 }
+        }
+      }
+    },
+    "budgets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "measure", "form"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "measure": { "type": "string", "description": "A name for the measure, such as tokens or rows. Quantities are non-negative numbers in this measure." },
+          "form": { "enum": ["wall", "gradient"] }
+        }
+      }
+    },
+    "units": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/unit" }
+    },
+    "edges": {
+      "description": "Pairs [finer id, coarser id]: the finer unit refines the coarser unit.",
+      "type": "array",
+      "items": { "type": "array", "prefixItems": [{ "$ref": "#/$defs/id" }, { "$ref": "#/$defs/id" }], "minItems": 2, "maxItems": 2 }
+    }
+  },
+  "$defs": {
+    "id": { "description": "The type of an id is not specified by the manifest. Fixtures use strings.", "type": "string" },
+    "cost": {
+      "type": "object",
+      "required": ["estimate", "tolerance"],
+      "additionalProperties": false,
+      "properties": {
+        "estimate": { "type": "number", "minimum": 0 },
+        "tolerance": { "type": "number", "minimum": 0 }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "required": ["id", "stratum", "scent", "cost", "covers"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "stratum": { "type": "string" },
+        "scent": { "description": "Opaque to the core." },
+        "cost": { "type": "object", "description": "Map from budget id to cost.", "additionalProperties": { "$ref": "#/$defs/cost" } },
+        "covers": { "enum": ["complete", "pending", "unbounded"] },
+        "payload": { "description": "Opaque. Present in fixtures for the default in-memory Payload Source; never read by the core." }
+      }
+    }
+  }
+}

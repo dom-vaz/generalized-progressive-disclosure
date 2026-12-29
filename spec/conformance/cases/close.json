@@ -1,0 +1,194 @@
+{
+  "id": "close",
+  "title": "close stops the episode; later demands are rejected",
+  "covers": [
+    "M3.19",
+    "M4.24",
+    "M4.28",
+    "M4.8"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "S0",
+        "S1",
+        "S2"
+      ],
+      "finer_than": [
+        [
+          "S1",
+          "S0"
+        ],
+        [
+          "S2",
+          "S1"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "r",
+        "stratum": "S0",
+        "scent": "scent of r",
+        "cost": {
+          "tokens": {
+            "estimate": 10,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "a",
+        "stratum": "S1",
+        "scent": "scent of a",
+        "cost": {
+          "tokens": {
+            "estimate": 20,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "b",
+        "stratum": "S1",
+        "scent": "scent of b",
+        "cost": {
+          "tokens": {
+            "estimate": 30,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "a1",
+        "stratum": "S2",
+        "scent": "scent of a1",
+        "cost": {
+          "tokens": {
+            "estimate": 40,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "b1",
+        "stratum": "S2",
+        "scent": "scent of b1",
+        "cost": {
+          "tokens": {
+            "estimate": 50,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      }
+    ],
+    "edges": [
+      [
+        "a",
+        "r"
+      ],
+      [
+        "b",
+        "r"
+      ],
+      [
+        "a1",
+        "a"
+      ],
+      [
+        "b1",
+        "b"
+      ]
+    ]
+  },
+  "limits": {
+    "tokens": 200
+  },
+  "open": {
+    "events": [
+      {
+        "event": "episode_opened",
+        "roots": [
+          "r"
+        ],
+        "spent": {
+          "tokens": 10
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "apply": {
+        "kind": "close"
+      },
+      "events": [
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "close"
+          }
+        },
+        {
+          "event": "episode_stopped",
+          "status": "satisfied"
+        }
+      ]
+    },
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "a"
+        ]
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "a"
+            ]
+          },
+          "reason": "not-open"
+        }
+      ]
+    },
+    {
+      "apply": {
+        "kind": "close"
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "close"
+          },
+          "reason": "not-open"
+        }
+      ]
+    },
+    {
+      "state": {
+        "disclosed": [
+          "r"
+        ],
+        "withdrawn": [],
+        "status": "satisfied"
+      }
+    }
+  ]
+}

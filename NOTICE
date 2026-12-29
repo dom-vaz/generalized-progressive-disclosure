@@ -1,0 +1,21 @@
+Generalized Progressive Disclosure
+Copyright 2026 Dominik Vazquez
+
+This product includes software developed as part of the Generalized Progressive
+Disclosure project (https://github.com/dom-vaz/generalized-progressive-disclosure).
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file for the
+full license text.
+
+-------------------------------------------------------------------------------
+Third-Party Dataset Attribution
+-------------------------------------------------------------------------------
+
+The benchmark trace files under `benchmarks/retrieval/results/` contain
+question and paper excerpts derived from the QASPER dataset ("A Dataset of
+Information-Seeking Questions and Answers Anchored in Research Papers",
+Pradeep Dasigi, Kyle Lo, Iz Beltagy, Arman Cohan, Noah A. Smith, and Matt
+Gardner, NAACL 2021, Allen Institute for AI — https://allenai.org/data/qasper).
+Those QASPER dataset excerpts are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/

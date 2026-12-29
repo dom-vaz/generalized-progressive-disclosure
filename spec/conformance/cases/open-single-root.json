@@ -1,0 +1,79 @@
+{
+  "id": "open-single-root",
+  "title": "A Material with one root and nothing else is complete at open",
+  "covers": [
+    "M4.26"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "S0",
+        "S1",
+        "S2"
+      ],
+      "finer_than": [
+        [
+          "S1",
+          "S0"
+        ],
+        [
+          "S2",
+          "S1"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "r",
+        "stratum": "S0",
+        "scent": "scent of r",
+        "cost": {
+          "tokens": {
+            "estimate": 10,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      }
+    ],
+    "edges": []
+  },
+  "limits": {
+    "tokens": 100
+  },
+  "open": {
+    "events": [
+      {
+        "event": "episode_opened",
+        "roots": [
+          "r"
+        ],
+        "spent": {
+          "tokens": 10
+        }
+      },
+      {
+        "event": "episode_stopped",
+        "status": "complete"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "state": {
+        "disclosed": [
+          "r"
+        ],
+        "withdrawn": [],
+        "status": "complete"
+      }
+    }
+  ]
+}

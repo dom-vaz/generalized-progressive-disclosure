@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://progressive-disclosure.dev/schemas/1.0.0/event.schema.json",
+  "title": "Event",
+  "description": "One event of the Event Log.",
+  "$defs": {
+    "spent": { "type": "object", "description": "Map from budget id to quantity.", "additionalProperties": { "type": "number", "minimum": 0 } },
+    "reason": { "enum": ["not-open", "unknown-unit", "not-available", "wall", "extension-failed", "extension-invalid", "not-disclosed", "root", "not-a-search-target", "search-failed", "too-many-hits", "search-invalid", "no-selector"] }
+  },
+  "oneOf": [
+    { "type": "object", "required": ["event", "roots", "spent"], "additionalProperties": false,
+      "properties": { "event": { "const": "episode_opened" }, "roots": { "type": "array", "items": { "type": "string" } }, "spent": { "$ref": "#/$defs/spent" } } },
+    { "type": "object", "required": ["event", "demand"], "additionalProperties": false,
+      "properties": { "event": { "const": "demand_accepted" }, "demand": { "$ref": "demand.schema.json" } } },
+    { "type": "object", "required": ["event", "demand", "reason"], "additionalProperties": false,
+      "properties": { "event": { "const": "demand_rejected" }, "demand": { "$ref": "demand.schema.json" }, "reason": { "$ref": "#/$defs/reason" } } },
+    { "type": "object", "required": ["event", "unit", "spent"], "additionalProperties": false,
+      "properties": { "event": { "const": "unit_disclosed" }, "unit": { "type": "string" }, "spent": { "$ref": "#/$defs/spent" } } },
+    { "type": "object", "required": ["event", "unit", "spent"], "additionalProperties": false,
+      "properties": { "event": { "const": "unit_withdrawn" }, "unit": { "type": "string" }, "spent": { "$ref": "#/$defs/spent" } } },
+    { "type": "object", "required": ["event", "units", "edges"], "additionalProperties": false,
+      "properties": { "event": { "const": "material_extended" },
+        "units": { "type": "array", "items": { "$ref": "material.schema.json#/$defs/unit" } },
+        "edges": { "type": "array", "items": { "type": "array", "prefixItems": [{ "type": "string" }, { "type": "string" }], "minItems": 2, "maxItems": 2 } } } },
+    { "type": "object", "required": ["event", "budget", "spent"], "additionalProperties": false,
+      "properties": { "event": { "const": "limit_crossed" }, "budget": { "type": "string" }, "spent": { "type": "number", "minimum": 0 } } },
+    { "type": "object", "required": ["event", "status"], "additionalProperties": false,
+      "properties": { "event": { "const": "episode_stopped" }, "status": { "enum": ["satisfied", "exhausted", "complete"] } } }
+  ]
+}

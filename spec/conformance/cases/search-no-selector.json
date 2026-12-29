@@ -1,0 +1,86 @@
+{
+  "id": "search-no-selector",
+  "title": "A search with no Selector is rejected",
+  "covers": [
+    "M6.8"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "T",
+        "S0",
+        "S1"
+      ],
+      "finer_than": [
+        [
+          "S0",
+          "T"
+        ],
+        [
+          "S1",
+          "S0"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "t",
+        "stratum": "T",
+        "scent": "a corpus. Search to see candidates.",
+        "cost": {
+          "tokens": {
+            "estimate": 0,
+            "tolerance": 0
+          }
+        },
+        "covers": "unbounded"
+      }
+    ],
+    "edges": []
+  },
+  "limits": {
+    "tokens": 100
+  },
+  "open": {
+    "events": [
+      {
+        "event": "episode_opened",
+        "roots": [
+          "t"
+        ],
+        "spent": {
+          "tokens": 0
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "apply": {
+        "kind": "search",
+        "target": "t",
+        "query": "q",
+        "count": 1
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "search",
+            "target": "t",
+            "query": "q",
+            "count": 1
+          },
+          "reason": "no-selector"
+        }
+      ]
+    }
+  ]
+}

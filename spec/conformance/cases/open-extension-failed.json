@@ -1,0 +1,64 @@
+{
+  "id": "open-extension-failed",
+  "title": "A failed extension at open refuses the episode",
+  "covers": [
+    "M4.5"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "S0",
+        "S1",
+        "S2"
+      ],
+      "finer_than": [
+        [
+          "S1",
+          "S0"
+        ],
+        [
+          "S2",
+          "S1"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "r",
+        "stratum": "S0",
+        "scent": "scent of r",
+        "cost": {
+          "tokens": {
+            "estimate": 10,
+            "tolerance": 0
+          }
+        },
+        "covers": "pending"
+      }
+    ],
+    "edges": []
+  },
+  "limits": {
+    "tokens": 200
+  },
+  "plugins": {
+    "extend": {
+      "r": [
+        {
+          "fail": true
+        }
+      ]
+    }
+  },
+  "open": {
+    "refused": "extension-failed"
+  },
+  "steps": []
+}

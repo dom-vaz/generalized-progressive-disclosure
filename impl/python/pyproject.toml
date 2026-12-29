@@ -1,0 +1,37 @@
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+progressive-disclosure = { workspace = true }
+progressive-disclosure-markdown = { workspace = true }
+progressive-disclosure-retrieval = { workspace = true }
+progressive-disclosure-timeseries = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "progressive-disclosure",
+    "progressive-disclosure-markdown",
+    "progressive-disclosure-retrieval",
+    "progressive-disclosure-timeseries",
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "mypy>=1.11",
+    "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+files = ["packages/progressive-disclosure/src", "packages/progressive-disclosure-markdown/src",
+         "packages/progressive-disclosure-retrieval/src", "packages/progressive-disclosure-timeseries/src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

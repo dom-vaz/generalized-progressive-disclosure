@@ -1,0 +1,296 @@
+{
+  "id": "search-rejections",
+  "title": "search: each rejection before the Selector reply",
+  "covers": [
+    "M4.19",
+    "M4.20",
+    "M4.29"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "T",
+        "S0",
+        "S1"
+      ],
+      "finer_than": [
+        [
+          "S0",
+          "T"
+        ],
+        [
+          "S1",
+          "S0"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "t",
+        "stratum": "T",
+        "scent": "a corpus. Search to see candidates.",
+        "cost": {
+          "tokens": {
+            "estimate": 0,
+            "tolerance": 0
+          }
+        },
+        "covers": "unbounded"
+      },
+      {
+        "id": "u",
+        "stratum": "S0",
+        "scent": "scent of u",
+        "cost": {
+          "tokens": {
+            "estimate": 5,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      }
+    ],
+    "edges": [
+      [
+        "u",
+        "t"
+      ]
+    ]
+  },
+  "limits": {
+    "tokens": 100
+  },
+  "plugins": {
+    "selector": true,
+    "search": [
+      {
+        "hits": [
+          {
+            "id": "d1",
+            "stratum": "S0",
+            "scent": "scent of d1",
+            "cost": {
+              "tokens": {
+                "estimate": 10,
+                "tolerance": 0
+              }
+            },
+            "covers": "pending"
+          },
+          {
+            "id": "d2",
+            "stratum": "S0",
+            "scent": "scent of d2",
+            "cost": {
+              "tokens": {
+                "estimate": 10,
+                "tolerance": 0
+              }
+            },
+            "covers": "complete"
+          }
+        ],
+        "edges": [
+          [
+            "d1",
+            "t"
+          ],
+          [
+            "d2",
+            "t"
+          ]
+        ]
+      },
+      {
+        "fail": true
+      },
+      {
+        "hits": [
+          {
+            "id": "h",
+            "stratum": "S0",
+            "scent": "scent of h",
+            "cost": {
+              "tokens": {
+                "estimate": 1,
+                "tolerance": 0
+              }
+            },
+            "covers": "complete"
+          }
+        ],
+        "edges": []
+      }
+    ]
+  },
+  "open": {
+    "events": [
+      {
+        "event": "episode_opened",
+        "roots": [
+          "t"
+        ],
+        "spent": {
+          "tokens": 0
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "apply": {
+        "kind": "search",
+        "target": "zz",
+        "query": "q",
+        "count": 1
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "search",
+            "target": "zz",
+            "query": "q",
+            "count": 1
+          },
+          "reason": "unknown-unit"
+        }
+      ]
+    },
+    {
+      "apply": {
+        "kind": "search",
+        "target": "u",
+        "query": "q",
+        "count": 1
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "search",
+            "target": "u",
+            "query": "q",
+            "count": 1
+          },
+          "reason": "not-disclosed"
+        }
+      ]
+    },
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "u"
+        ]
+      },
+      "events": [
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "u"
+            ]
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "u",
+          "spent": {
+            "tokens": 5
+          }
+        }
+      ]
+    },
+    {
+      "apply": {
+        "kind": "search",
+        "target": "u",
+        "query": "q",
+        "count": 1
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "search",
+            "target": "u",
+            "query": "q",
+            "count": 1
+          },
+          "reason": "not-a-search-target"
+        }
+      ]
+    },
+    {
+      "apply": {
+        "kind": "search",
+        "target": "t",
+        "query": "q",
+        "count": 1
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "search",
+            "target": "t",
+            "query": "q",
+            "count": 1
+          },
+          "reason": "too-many-hits"
+        }
+      ],
+      "note": "two hits, count 1"
+    },
+    {
+      "apply": {
+        "kind": "search",
+        "target": "t",
+        "query": "q",
+        "count": 1
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "search",
+            "target": "t",
+            "query": "q",
+            "count": 1
+          },
+          "reason": "search-failed"
+        }
+      ]
+    },
+    {
+      "apply": {
+        "kind": "search",
+        "target": "t",
+        "query": "q",
+        "count": 1
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "search",
+            "target": "t",
+            "query": "q",
+            "count": 1
+          },
+          "reason": "search-invalid"
+        }
+      ],
+      "note": "a hit with no edge would be a new root"
+    }
+  ]
+}

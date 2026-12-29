@@ -1,0 +1,175 @@
+{
+  "id": "search-target-prevents-exhausted",
+  "title": "Nothing fits, but a search target keeps the episode open",
+  "covers": [
+    "M4.27"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "T",
+        "S0",
+        "S1"
+      ],
+      "finer_than": [
+        [
+          "S0",
+          "T"
+        ],
+        [
+          "S1",
+          "S0"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "t",
+        "stratum": "T",
+        "scent": "a corpus. Search to see candidates.",
+        "cost": {
+          "tokens": {
+            "estimate": 0,
+            "tolerance": 0
+          }
+        },
+        "covers": "unbounded"
+      }
+    ],
+    "edges": []
+  },
+  "limits": {
+    "tokens": 50
+  },
+  "plugins": {
+    "selector": true,
+    "search": [
+      {
+        "hits": [
+          {
+            "id": "big",
+            "stratum": "S0",
+            "scent": "scent of big",
+            "cost": {
+              "tokens": {
+                "estimate": 100,
+                "tolerance": 0
+              }
+            },
+            "covers": "complete"
+          }
+        ],
+        "edges": [
+          [
+            "big",
+            "t"
+          ]
+        ]
+      }
+    ]
+  },
+  "open": {
+    "events": [
+      {
+        "event": "episode_opened",
+        "roots": [
+          "t"
+        ],
+        "spent": {
+          "tokens": 0
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "apply": {
+        "kind": "search",
+        "target": "t",
+        "query": "q",
+        "count": 1
+      },
+      "events": [
+        {
+          "event": "material_extended",
+          "units": [
+            {
+              "id": "big",
+              "stratum": "S0",
+              "scent": "scent of big",
+              "cost": {
+                "tokens": {
+                  "estimate": 100,
+                  "tolerance": 0
+                }
+              },
+              "covers": "complete"
+            }
+          ],
+          "edges": [
+            [
+              "big",
+              "t"
+            ]
+          ]
+        },
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "search",
+            "target": "t",
+            "query": "q",
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "state": {
+        "disclosed": [
+          "t"
+        ],
+        "withdrawn": [],
+        "status": "open"
+      }
+    },
+    {
+      "frontier": {
+        "available": [
+          {
+            "id": "big",
+            "scent": "scent of big",
+            "stratum": "S0",
+            "cost": {
+              "tokens": {
+                "estimate": 100,
+                "tolerance": 0
+              }
+            }
+          }
+        ],
+        "search_targets": [
+          {
+            "id": "t",
+            "scent": "a corpus. Search to see candidates."
+          }
+        ],
+        "budgets": {
+          "tokens": {
+            "spent": 0,
+            "limit": 50,
+            "form": "wall",
+            "headroom": 50
+          }
+        }
+      }
+    }
+  ]
+}

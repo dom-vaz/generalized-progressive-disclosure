@@ -1,0 +1,147 @@
+{
+  "$comment": "How each normative statement of the manifest is covered, when no case lists it in 'covers'. by: checker (enforced by the invariant checker on every case), declaration (checked on the conformance declaration), template (an obligation test template), harness (a property of the protocol that every run exercises), not-testable (with the reason), pending (blocked by an open finding).",
+  "M1.1": {
+    "by": "not-testable",
+    "why": "Defines scope; conformance itself is M8.1."
+  },
+  "M1.2": {
+    "by": "not-testable",
+    "why": "States what the manifest does not specify."
+  },
+  "M1.3": {
+    "by": "not-testable",
+    "why": "The call style is free by design; the adapter hides it."
+  },
+  "M1.4": {
+    "by": "not-testable",
+    "why": "Defines the keywords."
+  },
+  "M1.5": {
+    "by": "not-testable",
+    "why": "An editorial rule on the manifest itself."
+  },
+  "M1.6": {
+    "by": "not-testable",
+    "why": "An editorial rule on the manifest itself."
+  },
+  "M2.1": {
+    "by": "declaration",
+    "why": "The names map in the declaration must be complete and one-to-one (M8.4)."
+  },
+  "M3.4": {
+    "by": "not-testable",
+    "why": "The core does not read scent or payload. The suite sees that scent passes through the Frontier unchanged, but cannot see that it was not read."
+  },
+  "M3.20": {
+    "by": "not-testable",
+    "why": "The query is passed to the adapter's scripted Selector; the suite does not see the call."
+  },
+  "M3.22": {
+    "by": "not-testable",
+    "why": "Withdrawn in 0.2.0."
+  },
+  "M3.25": {
+    "by": "checker",
+    "why": "Checked after every event of every case, and against the spent field of each event."
+  },
+  "M3.27": {
+    "by": "not-testable",
+    "why": "Where an implementation keeps its state is internal."
+  },
+  "M4.2": {
+    "by": "checker",
+    "why": "The checker allows a change of State only inside an accepted demand."
+  },
+  "M5.3": {
+    "by": "checker",
+    "why": "The checker rebuilds the State from the first Material, the scripted replies, and the accepted demands, and the Event Log must agree at every step."
+  },
+  "M5.4": {
+    "by": "harness",
+    "why": "Every run reads the Event Log through the adapter."
+  },
+  "M6.1": {
+    "by": "not-testable",
+    "why": "A property of the wiring, which is per language."
+  },
+  "M6.2": {
+    "by": "not-testable",
+    "why": "Permits I/O in a plug-in and forbids it in the core; the harness cannot observe I/O."
+  },
+  "M6.3": {
+    "by": "checker",
+    "why": "Each material_extended must equal the scripted reply that caused it."
+  },
+  "M6.4": {
+    "by": "not-testable",
+    "why": "Internal to an implementation."
+  },
+  "M6.5": {
+    "by": "not-testable",
+    "why": "A property of the wiring."
+  },
+  "M6.6": {
+    "by": "not-testable",
+    "why": "The declaration has no field for a plug-in's target version. Recorded as a gap for a later version."
+  },
+  "M6.7": {
+    "by": "not-testable",
+    "why": "The wiring is per language. The part about the Selector is covered by search-no-selector."
+  },
+  "M6.12": {
+    "by": "not-testable",
+    "why": "It places no requirement."
+  },
+  "M6.13": {
+    "by": "template",
+    "why": "The obligation templates call the Payload Source through the adapter (ob.payload)."
+  },
+  "M7.1": {
+    "by": "template",
+    "why": "The runner's obligations mode."
+  },
+  "M7.2": {
+    "by": "template",
+    "why": "The runner's obligations mode reports pass, fail, or not-tested for each obligation."
+  },
+  "M8.1": {
+    "by": "harness",
+    "why": "The runner's run mode and the declaration check together."
+  },
+  "M8.2": {
+    "by": "not-testable",
+    "why": "Defines the one level."
+  },
+  "M8.3": {
+    "by": "declaration",
+    "why": "Validated against declaration.schema.json."
+  },
+  "M8.4": {
+    "by": "declaration",
+    "why": "The runner checks that names is complete and one-to-one. That it matches the API is declared, not checked."
+  },
+  "M8.5": {
+    "by": "declaration",
+    "why": "The runner compares the two major versions."
+  },
+  "M9.1": {
+    "by": "harness",
+    "why": "Every case compares the Event Log exactly and the Frontier as a set."
+  },
+  "M10.1": {
+    "by": "not-testable",
+    "why": "Versioning of the manifest."
+  },
+  "M10.2": {
+    "by": "not-testable",
+    "why": "Versioning of the manifest."
+  },
+  "M10.3": {
+    "by": "not-testable",
+    "why": "The process of amendment."
+  },
+  "M10.4": {
+    "by": "not-testable",
+    "why": "The changelog exists."
+  }
+}

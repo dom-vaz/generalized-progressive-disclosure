@@ -1,0 +1,59 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  spec:
+    name: specification
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Every case is consistent
+        run: uv run tools/conformance-runner/runner.py self-check
+      - name: Every normative statement is covered
+        run: uv run tools/conformance-runner/runner.py coverage
+      - name: The runner reports a broken implementation
+        run: |
+          uv run tools/conformance-runner/runner.py run -- python3 tools/conformance-runner/replay_adapter.py
+          if REPLAY_BREAK=1 uv run tools/conformance-runner/runner.py run -- python3 tools/conformance-runner/replay_adapter.py; then
+            echo "the runner passed a corrupted Event Log"; exit 1
+          fi
+
+  python:
+    name: python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.12", "3.13"]
+    defaults:
+      run:
+        working-directory: impl/python
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --python ${{ matrix.python }}
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - name: Tests, including the conformance suite on both surfaces
+        run: uv run pytest -q
+
+  benchmarks:
+    name: retrieval benchmark (offline)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: benchmarks/retrieval
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --python 3.13
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - name: Offline benchmark unit tests and report reproduction
+        run: |
+          uv run pytest -q
+          uv run gpd-bench --output results/qasper-100-final.jsonl --report /tmp/REPRODUCED_REPORT.md --report-only > /dev/null

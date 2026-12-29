@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://progressive-disclosure.dev/schemas/1.0.0/declaration.schema.json",
+  "title": "Conformance declaration",
+  "type": "object",
+  "required": ["manifest_version", "implementation", "names", "obligations", "suite_result"],
+  "additionalProperties": false,
+  "properties": {
+    "manifest_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "implementation": {
+      "type": "object", "required": ["name", "version", "language"], "additionalProperties": false,
+      "properties": { "name": { "type": "string" }, "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+" }, "language": { "type": "string" } }
+    },
+    "names": {
+      "description": "One entry for each normative name. The value is the local name, or the normative name itself. Must be one-to-one.",
+      "type": "object",
+      "required": ["Unit", "Stratum", "Material", "refines", "Budget", "Demand", "State", "Episode", "Frontier", "Selector"],
+      "additionalProperties": false,
+      "properties": {
+        "Unit": { "type": "string" }, "Stratum": { "type": "string" }, "Material": { "type": "string" }, "refines": { "type": "string" },
+        "Budget": { "type": "string" }, "Demand": { "type": "string" }, "State": { "type": "string" }, "Episode": { "type": "string" },
+        "Frontier": { "type": "string" }, "Selector": { "type": "string" }
+      }
+    },
+    "obligations": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["plugin", "obligation", "claimed"], "additionalProperties": false,
+        "properties": {
+          "plugin": { "type": "string" },
+          "obligation": { "enum": ["O-1", "O-2", "O-3", "O-4"] },
+          "claimed": { "type": "boolean" },
+          "oracle": { "type": "string" },
+          "result": { "enum": ["pass", "fail", "not-tested"] }
+        },
+        "if": { "properties": { "claimed": { "const": true } } },
+        "then": { "required": ["oracle", "result"] }
+      }
+    },
+    "suite_result": {
+      "type": "object", "required": ["suite_version", "passed", "failed"], "additionalProperties": false,
+      "properties": { "suite_version": { "type": "string" }, "passed": { "type": "integer", "minimum": 0 }, "failed": { "type": "integer", "minimum": 0 } }
+    }
+  }
+}

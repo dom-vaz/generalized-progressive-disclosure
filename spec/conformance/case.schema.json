@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://progressive-disclosure.dev/conformance/1.0.0/case.schema.json",
+  "title": "Conformance case",
+  "description": "One conformance case: inputs, scripted plug-in replies, and the expected behavior. See README.md.",
+  "type": "object",
+  "required": ["id", "title", "covers", "material", "limits", "open", "steps"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "title": { "type": "string" },
+    "covers": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^M\\d+\\.\\d+$" } },
+    "material": { "$ref": "https://progressive-disclosure.dev/schemas/1.0.0/material.schema.json" },
+    "limits": { "type": "object", "additionalProperties": { "type": "number", "minimum": 0 } },
+    "plugins": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "selector": { "type": "boolean", "default": false },
+        "extend": {
+          "description": "For each unit id, the replies of the Material Provider to extend(id), in call order.",
+          "type": "object",
+          "additionalProperties": { "type": "array", "items": { "$ref": "#/$defs/extend_reply" } }
+        },
+        "search": {
+          "description": "The replies of the Selector to search, in call order.",
+          "type": "array",
+          "items": { "$ref": "#/$defs/search_reply" }
+        }
+      }
+    },
+    "open": {
+      "oneOf": [
+        { "type": "object", "required": ["refused"], "additionalProperties": false,
+          "properties": { "refused": { "enum": ["invalid-material", "extension-failed", "extension-invalid"] } } },
+        { "type": "object", "required": ["events"], "additionalProperties": false,
+          "properties": { "events": { "type": "array", "items": { "$ref": "https://progressive-disclosure.dev/schemas/1.0.0/event.schema.json" } } } }
+      ]
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          { "type": "object", "required": ["apply", "events"], "additionalProperties": false,
+            "properties": {
+              "apply": { "$ref": "https://progressive-disclosure.dev/schemas/1.0.0/demand.schema.json" },
+              "events": { "type": "array", "items": { "$ref": "https://progressive-disclosure.dev/schemas/1.0.0/event.schema.json" } },
+              "note": { "type": "string" } } },
+          { "type": "object", "required": ["frontier"], "additionalProperties": false,
+            "properties": { "frontier": { "$ref": "#/$defs/frontier" }, "note": { "type": "string" } } },
+          { "type": "object", "required": ["state"], "additionalProperties": false,
+            "properties": { "state": { "$ref": "#/$defs/state" }, "note": { "type": "string" } } }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "unit": { "$ref": "https://progressive-disclosure.dev/schemas/1.0.0/material.schema.json#/$defs/unit" },
+    "edges": { "type": "array", "items": { "type": "array", "prefixItems": [{ "type": "string" }, { "type": "string" }], "minItems": 2, "maxItems": 2 } },
+    "extend_reply": {
+      "oneOf": [
+        { "type": "object", "required": ["units", "edges"], "additionalProperties": false,
+          "properties": { "units": { "type": "array", "items": { "$ref": "#/$defs/unit" } }, "edges": { "$ref": "#/$defs/edges" } } },
+        { "type": "object", "required": ["fail"], "additionalProperties": false, "properties": { "fail": { "const": true } } }
+      ]
+    },
+    "search_reply": {
+      "oneOf": [
+        { "type": "object", "required": ["hits", "edges"], "additionalProperties": false,
+          "properties": { "hits": { "type": "array", "items": { "$ref": "#/$defs/unit" } }, "edges": { "$ref": "#/$defs/edges" } } },
+        { "type": "object", "required": ["fail"], "additionalProperties": false, "properties": { "fail": { "const": true } } }
+      ]
+    },
+    "frontier": {
+      "type": "object",
+      "required": ["available", "search_targets", "budgets"],
+      "additionalProperties": false,
+      "properties": {
+        "available": { "type": "array", "items": {
+          "type": "object", "required": ["id", "scent", "stratum", "cost"], "additionalProperties": false,
+          "properties": { "id": { "type": "string" }, "scent": {}, "stratum": { "type": "string" },
+            "cost": { "type": "object", "additionalProperties": { "$ref": "https://progressive-disclosure.dev/schemas/1.0.0/material.schema.json#/$defs/cost" } } } } },
+        "search_targets": { "type": "array", "items": {
+          "type": "object", "required": ["id", "scent"], "additionalProperties": false,
+          "properties": { "id": { "type": "string" }, "scent": {} } } },
+        "budgets": { "type": "object", "additionalProperties": {
+          "type": "object", "required": ["spent", "limit", "form", "headroom"], "additionalProperties": false,
+          "properties": { "spent": { "type": "number" }, "limit": { "type": "number" }, "form": { "enum": ["wall", "gradient"] }, "headroom": { "type": "number" } } } }
+      }
+    },
+    "state": {
+      "type": "object",
+      "required": ["disclosed", "withdrawn", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "disclosed": { "description": "In disclosure order.", "type": "array", "items": { "type": "string" } },
+        "withdrawn": { "description": "Compared as a set.", "type": "array", "items": { "type": "string" } },
+        "status": { "enum": ["open", "satisfied", "exhausted", "complete"] }
+      }
+    }
+  }
+}

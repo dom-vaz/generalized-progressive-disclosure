@@ -1,0 +1,228 @@
+{
+  "id": "wall-atomic",
+  "title": "A batch that passes a wall fails as a whole, though part of it would fit",
+  "covers": [
+    "M3.18",
+    "M4.10",
+    "M4.13"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "S0",
+        "S1",
+        "S2"
+      ],
+      "finer_than": [
+        [
+          "S1",
+          "S0"
+        ],
+        [
+          "S2",
+          "S1"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "r",
+        "stratum": "S0",
+        "scent": "scent of r",
+        "cost": {
+          "tokens": {
+            "estimate": 10,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "a",
+        "stratum": "S1",
+        "scent": "scent of a",
+        "cost": {
+          "tokens": {
+            "estimate": 20,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "b",
+        "stratum": "S1",
+        "scent": "scent of b",
+        "cost": {
+          "tokens": {
+            "estimate": 30,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "a1",
+        "stratum": "S2",
+        "scent": "scent of a1",
+        "cost": {
+          "tokens": {
+            "estimate": 40,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      },
+      {
+        "id": "b1",
+        "stratum": "S2",
+        "scent": "scent of b1",
+        "cost": {
+          "tokens": {
+            "estimate": 50,
+            "tolerance": 0
+          }
+        },
+        "covers": "complete"
+      }
+    ],
+    "edges": [
+      [
+        "a",
+        "r"
+      ],
+      [
+        "b",
+        "r"
+      ],
+      [
+        "a1",
+        "a"
+      ],
+      [
+        "b1",
+        "b"
+      ]
+    ]
+  },
+  "limits": {
+    "tokens": 50
+  },
+  "open": {
+    "events": [
+      {
+        "event": "episode_opened",
+        "roots": [
+          "r"
+        ],
+        "spent": {
+          "tokens": 10
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "a",
+          "b"
+        ]
+      },
+      "events": [
+        {
+          "event": "demand_rejected",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "a",
+              "b"
+            ]
+          },
+          "reason": "wall"
+        }
+      ],
+      "note": "10 + 20 + 30 = 60 > 50"
+    },
+    {
+      "state": {
+        "disclosed": [
+          "r"
+        ],
+        "withdrawn": [],
+        "status": "open"
+      }
+    },
+    {
+      "apply": {
+        "kind": "disclose",
+        "units": [
+          "a"
+        ]
+      },
+      "events": [
+        {
+          "event": "demand_accepted",
+          "demand": {
+            "kind": "disclose",
+            "units": [
+              "a"
+            ]
+          }
+        },
+        {
+          "event": "unit_disclosed",
+          "unit": "a",
+          "spent": {
+            "tokens": 30
+          }
+        }
+      ]
+    },
+    {
+      "frontier": {
+        "available": [
+          {
+            "id": "b",
+            "scent": "scent of b",
+            "stratum": "S1",
+            "cost": {
+              "tokens": {
+                "estimate": 30,
+                "tolerance": 0
+              }
+            }
+          },
+          {
+            "id": "a1",
+            "scent": "scent of a1",
+            "stratum": "S2",
+            "cost": {
+              "tokens": {
+                "estimate": 40,
+                "tolerance": 0
+              }
+            }
+          }
+        ],
+        "search_targets": [],
+        "budgets": {
+          "tokens": {
+            "spent": 30,
+            "limit": 50,
+            "form": "wall",
+            "headroom": 20
+          }
+        }
+      }
+    }
+  ]
+}

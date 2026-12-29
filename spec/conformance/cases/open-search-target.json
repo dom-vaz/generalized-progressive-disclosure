@@ -1,0 +1,96 @@
+{
+  "id": "open-search-target",
+  "title": "An episode with only a search target opens and is not exhausted",
+  "covers": [
+    "M4.6",
+    "M4.27",
+    "M3.29"
+  ],
+  "material": {
+    "strata": {
+      "ids": [
+        "T",
+        "S0",
+        "S1"
+      ],
+      "finer_than": [
+        [
+          "S0",
+          "T"
+        ],
+        [
+          "S1",
+          "S0"
+        ]
+      ]
+    },
+    "budgets": [
+      {
+        "id": "tokens",
+        "measure": "tokens",
+        "form": "wall"
+      }
+    ],
+    "units": [
+      {
+        "id": "t",
+        "stratum": "T",
+        "scent": "a corpus. Search to see candidates.",
+        "cost": {
+          "tokens": {
+            "estimate": 0,
+            "tolerance": 0
+          }
+        },
+        "covers": "unbounded"
+      }
+    ],
+    "edges": []
+  },
+  "limits": {
+    "tokens": 100
+  },
+  "open": {
+    "events": [
+      {
+        "event": "episode_opened",
+        "roots": [
+          "t"
+        ],
+        "spent": {
+          "tokens": 0
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "frontier": {
+        "available": [],
+        "search_targets": [
+          {
+            "id": "t",
+            "scent": "a corpus. Search to see candidates."
+          }
+        ],
+        "budgets": {
+          "tokens": {
+            "spent": 0,
+            "limit": 100,
+            "form": "wall",
+            "headroom": 100
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "disclosed": [
+          "t"
+        ],
+        "withdrawn": [],
+        "status": "open"
+      }
+    }
+  ]
+}

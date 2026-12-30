@@ -2,7 +2,7 @@
 
 **A language-independent specification, conformance suite, and reference engine for delivering information in layers — coarsest useful view first, finer detail only on demand, always inside a measurable budget.**
 
-> **Explainer Video (9 min):** [Watch *Generalized Progressive Disclosure: Beyond Chunk RAG & Ad-Hoc Agent Context* on YouTube](https://youtu.be/EqqB5uEjHdg)
+> **Explainer Video (9 min):** [Watch *Generalized Progressive Disclosure: Beyond Chunk RAG & Ad-Hoc Agent Context* on YouTube](https://youtu.be/Tvqs2VQ2hSc)
 
 ---
 
@@ -211,7 +211,7 @@ See [`benchmarks/retrieval/REPORT.md`](benchmarks/retrieval/REPORT.md) for the c
 
 ## Where to go next
 
-- **Watch the 9-minute visual walkthrough:** [YouTube Explainer Video](https://youtu.be/EqqB5uEjHdg)
+- **Watch the 9-minute visual walkthrough:** [YouTube Explainer Video](https://youtu.be/Tvqs2VQ2hSc)
 - **Understand the paradigm & 5-question litmus test:** [`docs/concepts.md`](docs/concepts.md)
 - **Follow a step-by-step 412-document retrieval walkthrough:** [`docs/retrieval-walkthrough.md`](docs/retrieval-walkthrough.md)
 - **Explore the research & ecosystem work GPD builds upon:** [`docs/prior-art.md`](docs/prior-art.md)
